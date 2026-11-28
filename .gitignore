@@ -16,3 +16,12 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# sioc build
+build/
+# fixture build artifacts (tests build into a temp dir, but keep tidy)
+test/fixtures/**/*.o
+test/fixtures/**/buggy
+test/fixtures/**/fixed
+test/fixtures/**/*.map
+test/fixtures/**/*.dylib
